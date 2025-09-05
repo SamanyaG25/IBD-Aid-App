@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150849300056",
+    "project_id": "ibd-aid",
+    "storage_bucket": "ibd-aid.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150849300056:android:a6a162d741bd9e1f634c2d",
+        "android_client_info": {
+          "package_name": "com.example.ibdaid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn0uGMvLZt7nXmfGpRbBdmjIjB88JPxWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

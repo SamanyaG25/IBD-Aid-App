@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".SuggestionsPage">
+
+    <TextView
+        android:id="@+id/preference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle = "bold"
+        android:textSize = "20sp"
+        android:text="Dietary Preference" />
+
+    <Spinner
+        android:id="@+id/dietarypreference"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Select Filter 1">
+    </Spinner>
+
+    <TextView
+        android:id="@+id/occassiontext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle = "bold"
+        android:textSize = "20sp"
+        android:text="Occasion" />
+
+    <Spinner
+        android:id="@+id/occasion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Select Filter 2">
+    </Spinner>
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".IndividualEntry"
+        android:orientation="horizontal"
+        >
+
+        <Switch
+            android:id="@+id/lactoseFree"
+            android:layout_width="310dp"
+            android:layout_height="wrap_content"
+            android:textStyle = "bold"
+            android:textSize = "20sp"
+            android:layout_marginBottom="16dp"
+            android:text="Lactose Free" />
+
+        <TextView
+            android:id="@+id/lactoseFreeValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:paddingTop="20dp"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".IndividualEntry"
+        android:orientation="horizontal"
+        >
+
+        <Switch
+            android:id="@+id/glutenfree"
+            android:layout_width="310dp"
+            android:textStyle = "bold"
+            android:textSize = "20sp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Gluten Free" />
+
+        <TextView
+            android:id="@+id/glutenfreeValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:paddingTop="20dp"
+            />
+
+    </LinearLayout>
+
+
+
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Begin Search"
+        android:id="@+id/beginsearch"
+        android:layout_gravity="center"/>
+
+</LinearLayout>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">IBD Aid</string>
+    <string-array name="dietary_preferences">
+        <item>Vegan</item>
+        <item>Vegetarian</item>
+        <item>Non-vegetarian</item>
+    </string-array>
+
+    <string-array name="occasion">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+    </string-array>
+
+    <string-array name="portion">
+        <item>Main-dish</item>
+        <item>Drink</item>
+        <item>Side</item>
+    </string-array>
+
+</resources>

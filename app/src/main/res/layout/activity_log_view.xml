@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LogView"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+
+    <TextView
+        android:id="@+id/monthDayYear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:gravity="center"
+        android:textSize="26sp"
+        android:layout_marginBottom="20sp"
+        android:textStyle="bold"/>
+
+    <CalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        />
+
+
+
+        <Button
+            android:id="@+id/addentry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Entry"
+            android:gravity="end"
+            android:layout_gravity="end"
+            android:visibility="invisible"
+            />
+
+
+        <Button
+            android:id="@+id/editentry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Entry"
+            android:gravity="end"
+            android:layout_gravity="end"
+            android:visibility="invisible"
+            />
+
+
+
+
+
+</LinearLayout>

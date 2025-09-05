@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EditView"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".EditView"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/monthDayYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:gravity="center"
+            android:textSize="26sp"
+            android:layout_marginBottom="20sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/food"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daily Food Consumption"
+            android:gravity="start"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor ="#704cac"/>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".EditView"
+            android:orientation="horizontal"
+            android:padding="2dp">
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="vertical"
+                android:padding="15dp">
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="5dp"
+                    />
+
+                <TextView
+                    android:id="@+id/breakfast"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Breakfast"
+                    android:gravity="start"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="20sp"/>
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="15dp"
+                    />
+                <TextView
+                    android:id="@+id/lunch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Lunch"
+                    android:gravity="start"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="20sp"/>
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="15dp"
+                    />
+                <TextView
+                    android:id="@+id/dinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dinner"
+                    android:gravity="start"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:layout_marginStart="20sp"/>
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="5dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="vertical"
+                android:padding="15dp">
+
+                <EditText
+                    android:id="@+id/breakfastEntry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ems="10"
+                    android:inputType="textPersonName"
+                    android:hint="Breakfast" />
+
+                <EditText
+                    android:id="@+id/lunchEntry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ems="10"
+                    android:inputType="textPersonName"
+                    android:hint="Lunch" />
+                <EditText
+                    android:id="@+id/dinnerEntry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ems="10"
+                    android:inputType="textPersonName"
+                    android:hint="Dinner" />
+
+
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            />
+
+        <TextView
+            android:id="@+id/symptoms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Symptoms"
+            android:gravity="start"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor ="#704cac"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".EditView"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/cramping"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Abdominal Pain/Cramping"
+                android:gravity="start"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                android:padding="15dp">
+
+                <Button
+                    android:id="@+id/crampadd"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="+" />
+
+
+                <TextView
+                    android:id="@+id/crampingnumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20sp"
+                    android:text="0"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/crampsubtract"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="-" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/restroomfrequency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Restroom Frequency"
+                android:gravity="start"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                android:padding="15dp">
+
+                <Button
+                    android:id="@+id/restroomadd"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="+" />
+
+
+                <TextView
+                    android:id="@+id/restroomnumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20sp"
+                    android:text="0"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/restroomsubtract"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="-" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                >
+
+                <Switch
+                    android:id="@+id/bleeding"
+                    android:layout_width="250dp"
+                    android:layout_height="wrap_content"
+                    android:text="Visible Bleeding"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/bleedingvalue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No"
+                    android:visibility="invisible"
+                    android:gravity="center"
+                    android:textSize="20sp"
+                    android:paddingTop="20dp"
+                    />
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            />
+
+        <TextView
+            android:id="@+id/Fitness"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Physical Health"
+            android:gravity="start"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor ="#704cac"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".EditView"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/exercise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hours of Physical Activity"
+                android:gravity="start"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                android:padding="15dp">
+
+                <Button
+                    android:id="@+id/exerciseadd"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="+" />
+
+
+                <TextView
+                    android:id="@+id/exercisenumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20sp"
+                    android:text="0"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/exercisesubtract"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="-" />
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/sleep"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hours of Sleep"
+                android:gravity="start"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                android:padding="15dp">
+
+                <Button
+                    android:id="@+id/sleepadd"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="+" />
+
+
+                <TextView
+                    android:id="@+id/sleepnumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="20sp"
+                    android:text="0"
+                    android:gravity="center"/>
+
+                <Button
+                    android:id="@+id/sleepsubtract"
+                    android:layout_width="10dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="-" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/stress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stress Level (1-10)"
+                android:gravity="start"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:id="@+id/stressnumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:visibility="invisible"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:paddingTop="20dp"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:context=".EditView"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:id="@+id/one"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_weight="1"
+                    android:text="1" />
+
+
+                <SeekBar
+                    android:id="@+id/seekBar4"
+                    android:layout_width="wrap_content"
+                    android:max = "10"
+                    android:min = "1"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="100" />
+
+                <TextView
+                    android:id="@+id/ten"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="20sp"
+                    android:layout_weight="1"
+                    android:layout_gravity="end"
+                    android:gravity="end"
+                    android:text="10" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/save"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Save Entry" />
+
+
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+
+
+
+
+
+</ScrollView>
+
